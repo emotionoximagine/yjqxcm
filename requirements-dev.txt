@@ -1,0 +1,17 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# ==========================================================
+# Development and test dependencies
+# ==========================================================
+#     pip install -r requirements.txt -r requirements-dev.txt
+# ----------------------------------------------------------
+
+pytest>=7.4.0
+pytest-cov>=7.1.0
+pytest-mock>=3.12.0
+pytest-asyncio>=1.4.0
+pytest-timeout>=2.4.0
+
+ruff>=0.16.1
+
+# Needed only to exercise the Cognito auth provider in tests.
+boto3>=1.43.63
