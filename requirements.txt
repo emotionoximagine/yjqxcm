@@ -65,7 +65,7 @@ python-dotenv==1.2.2
 # silently broke the MCP server on any clean install while a stale local
 # venv kept passing. Everything else in this file is pinned; this was the
 # one exception, and it is exactly the one that bit.
-mcp==1.28.1
+mcp==2.3.0
 
 # ── Optional ─────────────────────────────────────────────
 # boto3 is only needed for AUTH_PROVIDER=cognito. The default
